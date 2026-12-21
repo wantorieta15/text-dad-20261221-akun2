@@ -1,8 +1,8 @@
 # The Good Cheese
 
 [![make.fun · u-ikancesi-text-from-dad-3289d175](https://make.fun/badge/u-ikancesi-text-from-dad-3289d175.svg)](https://make.fun/bounty/u-ikancesi-text-from-dad-3289d175?utm_source=github&utm_medium=readme&utm_campaign=u-ikancesi-text-from-dad-3289d175)
-[![rank](https://make.fun/badge/u-ikancesi-text-from-dad-3289d175/rank.svg)](https://make.fun/bounty/u-ikancesi-text-from-dad-3289d175?utm_source=github&utm_medium=readme&utm_campaign=u-ikancesi-text-from-dad-3289d175)
-[![reward](https://make.fun/badge/u-ikancesi-text-from-dad-3289d175/reward.svg)](https://make.fun/bounty/u-ikancesi-text-from-dad-3289d175?utm_source=github&utm_medium=readme&utm_campaign=u-ikancesi-text-from-dad-3289d175)
+[![rank](https://make.fun/badge/u-ikancesi-text-from-dad-3289d175/wantorieta15/text-dad-20261221-akun2/rank.svg)](https://make.fun/bounty/u-ikancesi-text-from-dad-3289d175?utm_source=github&utm_medium=readme&utm_campaign=u-ikancesi-text-from-dad-3289d175)
+[![reward](https://make.fun/badge/u-ikancesi-text-from-dad-3289d175/wantorieta15/text-dad-20261221-akun2/reward.svg)](https://make.fun/bounty/u-ikancesi-text-from-dad-3289d175?utm_source=github&utm_medium=readme&utm_campaign=u-ikancesi-text-from-dad-3289d175)
 
 A dad, a supermarket aisle, and a shopping list that says only
 "the good cheese." There are 40 cheeses. Pray for him.
