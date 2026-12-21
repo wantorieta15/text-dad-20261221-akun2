@@ -20,9 +20,12 @@ Why this text works, beat by beat:
 * "YOUR MOTHER'S LIST SAYS 'THE GOOD CHEESE.'" - The list is law,
   and it is maddeningly vague. "The good cheese" is a phrase only
   the person who wrote it could decode.
-* "THERE ARE 40 CHEESES HERE, SON." - The specific number does the
-  comedy. Forty is both an accurate count and a cry for help, and
-  the formal "SON" turns a grocery run into a battlefield dispatch.
+* "THERE ARE 40 CHEESES." - The specific number does the comedy.
+  Forty is both an accurate count and a cry for help.
+* "ONE COSTS $18. EIGHTEEN, SON." - The second, purely dad beat:
+  price shock, repeated in words because the digits alone clearly
+  did not convey the outrage. The formal "SON" turns a grocery run
+  into a battlefield dispatch.
 * "PRAY FOR ME. -DAD" - The sign-off every dad insists on, as if
   the contact name above the message were not evidence enough.
 
@@ -38,7 +41,8 @@ import os
 # is obvious at a glance: it must stay at or under 160 characters.
 ENTRY_TEXT = (
     "I'M AT THE STORE. YOUR MOTHER'S LIST SAYS 'THE GOOD CHEESE.' "
-    "THERE ARE 40 CHEESES HERE, SON. PRAY FOR ME. -DAD"
+    "THERE ARE 40 CHEESES. ONE COSTS $18. EIGHTEEN, SON. "
+    "PRAY FOR ME. -DAD"
 )
 
 
